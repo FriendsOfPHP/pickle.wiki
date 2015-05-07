@@ -1,14 +1,16 @@
 ## Install options
-pickle install foo
+
+## pickle install foo
 looks up for a package named "foo" in this order:
 1. pickleweb
 2. pecl.php.net
 
-pickle install vendor/foo
+## pickle install vendor/foo
 looks up for a vendor/foo on pickleweb
 
-pickle install ext-foo, mainly for composer support as most composer.json uses ext-foo in require
+## pickle install ext-foo
+mainly for composer support as most composer.json uses ext-foo in require
 alias for pickle install foo
 
-pickle install ext-vendor/foo
+## pickle install ext-vendor/foo
 alias for pickle install vendor/foo, same reason as pickle install ext-foo
