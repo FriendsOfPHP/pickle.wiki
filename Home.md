@@ -37,3 +37,16 @@ looks up in the ./vendor/foo directory for the extension sources
 
 ## pickle install vendor-foo.zip
 vendor-foo.zip, archive containing the extensions sources or binary to install
+
+## Release options
+
+### pickle release /some/path
+Package the source of the extension as a tarball. This imply --source switch by default.
+
+### pickle release --binary /some/path
+Builds the source and packages the binaries. Care is taken about LICENSE, README and several other accompanying files from the source tree.
+
+Pickle will fetch the source using the package name rules as described in the install command. Thus, supported are local source trees as well as direct source links or just package names.
+
+
+
