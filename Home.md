@@ -7,6 +7,10 @@ Examples:
 * ext-curl
 * ext-phar
 
+The list is available in:
+
+http://pickle.link/json/core-5.5.json, respectively 5.5, 5.6, 7.0 or any other branches
+
 ## Install options
 
 ## pickle install foo
@@ -14,12 +18,13 @@ looks up for a package named "foo" in this order:
 1. pickleweb
 2. pecl.php.net
 
-## pickle install vendor/foo
-looks up for a vendor/foo on pickleweb
 
 ## pickle install ext-foo
 mainly for composer support as most composer.json uses ext-foo in require
 alias for pickle install foo
+
+## pickle install vendor/foo
+looks up for a vendor/foo on pickleweb
 
 ## pickle install ext-vendor/foo
 alias for pickle install vendor/foo, same reason as pickle install ext-foo
@@ -32,6 +37,3 @@ looks up in the ./vendor/foo directory for the extension sources
 
 ## pickle install vendor-foo.zip
 vendor-foo.zip, archive containing the extensions sources or binary to install
-
-
-
