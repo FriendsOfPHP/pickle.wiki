@@ -1,3 +1,12 @@
+## core extensions
+
+picklweb will provide a list of extensions. See https://github.com/FriendsOfPHP/pickleweb/issues/36
+
+Examples:
+ext-gd
+ext-curl
+ext-phar
+
 ## Install options
 
 ## pickle install foo
