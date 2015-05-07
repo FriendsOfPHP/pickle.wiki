@@ -23,3 +23,15 @@ alias for pickle install foo
 
 ## pickle install ext-vendor/foo
 alias for pickle install vendor/foo, same reason as pickle install ext-foo
+
+## pickle install ./vendor/foo
+looks up in the ./vendor/foo directory for the extension sources
+
+## pickle install <url>
+<url> can be either http, git, svn etc. Either a zip or a repository
+
+## pickle install vendor-foo.zip
+vendor-foo.zip, archive containing the extensions sources or binary to install
+
+
+
