@@ -9,7 +9,7 @@ Examples:
 
 The list is available in:
 
-http://pickle.link/json/core-5.5.json, respectively 5.5, 5.6, 7.0 or any other branches
+http://pickle.link/json/PHP-5.5.json, respectively 5.5, 5.6, 7.0 or any other branches
 
 ## Install options
 
